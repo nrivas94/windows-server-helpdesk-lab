@@ -1,139 +1,81 @@
-\# Active Directory Setup
+# Active Directory Setup
 
-
-
-\## Overview
-
-
+## Overview
 
 This section documents the configuration and verification of Active Directory Domain Services in the Windows Server 2022 help desk lab.
 
-
-
 The server functions as the primary domain controller and provides centralized authentication, domain management, and DNS services for the Windows 11 client environment.
-
-
 
 Because this lab was originally completed before portfolio documentation began, the screenshots in this section show the completed configuration and current-state verification rather than each installation step.
 
+## Server Configuration
 
+- **Server name:** `CA-DC-01`
+- **Server IP address:** `10.1.10.2`
+- **Active Directory role:** Active Directory Domain Services
+- **DNS role:** DNS Server
+- **Domain name:** `nrivastech.com`
 
-\## Server Configuration
-
-
-Server Name: CA-DC-01
-
-Server IP address: 10.1.10.2
-
-Active Directory role: Active Directory Domain Services
-
-DNS Role: DNS Server
-
-Domain Name: nrivastech.com
-
-
-
-\## Active Directory Domain Services
-
-
+## Active Directory Domain Services
 
 The Active Directory Domain Services role was installed using Server Manager. After installation, the server was promoted to the first domain controller in a new forest.
 
-
-
 Active Directory provides centralized management for:
 
+- User accounts
+- Computers
+- Security groups
+- Organizational Units
+- Authentication and access control
 
+![Active Directory Domain Services installed in Server Manager](../screenshots/03-active-directory-setup/server-manager-ad-ds.png)
 
-User accounts
-
-Computers
-
-Security groups
-
-Organizational Units (OUs)
-
-Authentication and access control
-
-
-
-!\[Active Directory Installation]windows-server-helpdesk-lab\\screenshots\\03-active-directory-setup\\server-manager-ad-ds
-
-
-
-\## Domain Structure
-
-
-
-Domain Structure
-
-
+## Domain Structure
 
 After promotion and restart, Active Directory Users and Computers was used to confirm successful domain creation.
 
+The domain structure contains default containers and organizational units, including:
 
+- Builtin
+- Computers
+- Domain Controllers
+- Users
 
-Default containers include:
+The environment also contains the custom `Lab Users` organizational unit used to organize lab accounts and security groups.
 
+![Active Directory domain structure](../screenshots/03-active-directory-setup/active-directory-domain-tree.png)
 
+## Domain Controller Verification
 
-Builtin
+The server `CA-DC-01` appears in the Domain Controllers organizational unit, confirming that it was successfully promoted and is recognized as a domain controller.
 
-Computers
+![Domain controller object in Active Directory](../screenshots/03-active-directory-setup/domain-controller-object.png)
 
-Domain Controllers
+## Configuration Verification
 
-Users
+The following commands and tools were used to confirm the server configuration:
 
-
-
-!\[Domain Structure Confirmation]windows-server-helpdesk-lab\\screenshots\\03-active-directory-setup\\active-directory-domain-tree
-
-
-
-\## Domain Controller Verification
-
-
-
-The server CA-DC-01 appears in the Domain Controllers OU, confirming it is successfully promoted and functioning as a domain controller.
-
-
-
-!\[Domain Controller Verification]windows-server-helpdesk-lab\\screenshots\\03-active-directory-setup\\domain-controller-odject
-
-
-
-\## Verification
-
-
-
-The following commands and tools were used to confirm proper configuration:
-
-
-
-\-Server identity
-
-\-Network configuration
-
-\-domain membership
-
-
+- Server identity
+- Network configuration
+- Signed-in domain account
+- Domain membership
 
 Commands used:
 
-\-hostname
+- `hostname`
+- `whoami`
+- `ipconfig`
 
-\-whoami
+The command output confirmed the server hostname, domain Administrator account, and static IPv4 configuration.
 
-\-ipconfig
+![Active Directory verification commands](../screenshots/03-active-directory-setup/verification-commands.png)
 
+The Windows system information also confirmed that the server was named `CA-DC-01` and belonged to the `nrivastech.com` domain.
 
+![Server name and domain verification](../screenshots/03-active-directory-setup/server-name-and-domain.png)
 
-!\[Verification]windows-server-helpdesk-lab\\screenshots\\03-active-directory-setup\\verification-commands
+## Result
 
+Active Directory Domain Services and DNS were successfully installed on `CA-DC-01`.
 
-
-!\[Verification]windows-server-helpdesk-lab\\screenshots\\03-active-directory-setup\\server-name-and-domain
-
-
-
+The server was promoted as the first domain controller for the `nrivastech.com` forest, and the completed domain structure was verified through Active Directory Users and Computers, Windows system information, and command-line tools.
