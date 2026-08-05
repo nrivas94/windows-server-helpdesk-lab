@@ -54,36 +54,20 @@ The project was designed to demonstrate the ability to:
 
 ## Lab Environment
 
-
-
 | Component | Configuration |
-
 |---|---|
-
 | Hypervisor | Oracle VirtualBox 7.1.8 |
-
 | Server operating system | Windows Server 2022 |
-
 | Client operating system | Windows 11 Pro |
-
 | Domain controller | `CA-DC-01` |
-
 | Client computer | `Desktop01` |
-
 | Active Directory domain | `nrivastech.com` |
-
 | Server IP address | `10.1.10.2` |
-
 | Client IP address | `10.1.10.3` |
-
 | Default gateway | `10.1.10.1` |
-
 | Preferred DNS server | `10.1.10.2` |
-
 | Primary lab network | VirtualBox host-only network |
-
 | Ticketing platform | Jira Service Management |
-
 | Endpoint-management platform | Action1 |
 
 
