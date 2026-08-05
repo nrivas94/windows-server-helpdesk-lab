@@ -1,8 +1,8 @@
-\# Project Planning
+# Project Planning
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -18,7 +18,7 @@ The environment was built in Oracle VirtualBox and designed to provide hands-on 
 
 
 
-\## Project Goals
+## Project Goals
 
 
 
@@ -30,29 +30,29 @@ The project was designed to demonstrate the ability to:
 
 
 
-\- Build and configure Windows virtual machines
+- Build and configure Windows virtual machines
 
-\- Install and administer Active Directory Domain Services
+- Install and administer Active Directory Domain Services
 
-\- Configure internal DNS and static IP addressing
+- Configure internal DNS and static IP addressing
 
-\- Join a Windows workstation to a domain
+- Join a Windows workstation to a domain
 
-\- Create and manage domain users and security groups
+- Create and manage domain users and security groups
 
-\- Troubleshoot account authentication problems
+- Troubleshoot account authentication problems
 
-\- Configure shared folders and network drives
+- Configure shared folders and network drives
 
-\- Apply centralized settings through Group Policy
+- Apply centralized settings through Group Policy
 
-\- Document incidents in Jira Service Management
+- Document incidents in Jira Service Management
 
-\- Review endpoint inventory and patch activity through Action1
+- Review endpoint inventory and patch activity through Action1
 
 
 
-\## Lab Environment
+## Lab Environment
 
 
 
@@ -88,7 +88,7 @@ The project was designed to demonstrate the ability to:
 
 
 
-\## Project Scope
+## Project Scope
 
 
 
@@ -96,27 +96,27 @@ The project includes the following technical areas:
 
 
 
-1\. Virtual-machine creation and operating-system installation
+1. Virtual-machine creation and operating-system installation
 
-2\. Windows Server configuration
+2. Windows Server configuration
 
-3\. Active Directory and DNS deployment
+3. Active Directory and DNS deployment
 
-4\. Windows 11 domain integration
+4. Windows 11 domain integration
 
-5\. Active Directory account management
+5. Active Directory account management
 
-6\. File sharing and permission administration
+6. File sharing and permission administration
 
-7\. Group Policy configuration
+7. Group Policy configuration
 
-8\. Simulated help desk incident troubleshooting
+8. Simulated help desk incident troubleshooting
 
-9\. Endpoint inventory and patch-management reporting
+9. Endpoint inventory and patch-management reporting
 
 
 
-\## Network Design
+## Network Design
 
 
 
@@ -136,7 +136,7 @@ The domain controller provides internal DNS services for the `nrivastech.com` do
 
 
 
-\## Documentation Approach
+## Documentation Approach
 
 
 
@@ -152,7 +152,7 @@ Where appropriate, troubleshooting scenarios were reproduced in the controlled l
 
 
 
-\## Success Criteria
+## Success Criteria
 
 
 
@@ -160,29 +160,29 @@ The project would be considered successful when:
 
 
 
-\- The Windows Server VM was functioning as a domain controller
+- The Windows Server VM was functioning as a domain controller
 
-\- The Windows 11 client could join the domain
+- The Windows 11 client could join the domain
 
-\- Domain users could authenticate from the client
+- Domain users could authenticate from the client
 
-\- DNS could resolve internal domain resources
+- DNS could resolve internal domain resources
 
-\- Account restrictions and lockouts could be reproduced and resolved
+- Account restrictions and lockouts could be reproduced and resolved
 
-\- Authorized users could access protected shared folders
+- Authorized users could access protected shared folders
 
-\- Unauthorized users were denied access
+- Unauthorized users were denied access
 
-\- Group Policy settings applied to the domain client
+- Group Policy settings applied to the domain client
 
-\- Help desk incidents were documented and resolved in Jira
+- Help desk incidents were documented and resolved in Jira
 
-\- Action1 displayed endpoint, inventory, and patch information
+- Action1 displayed endpoint, inventory, and patch information
 
 
 
-\## Final Outcome
+## Final Outcome
 
 
 
